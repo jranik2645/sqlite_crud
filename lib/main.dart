@@ -1,0 +1,28 @@
+import 'package:flutter/material.dart';
+import 'package:sqlite_database/view/contact_list_page.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  // (optional) DB init করতে পারেন, কিন্তু MyDbHelper.initDb() ফাংশন demand-based কলও করবে।
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+       debugShowCheckedModeBanner: false,
+      title: 'Contacts Demo',
+      theme: ThemeData(
+        useMaterial3: true,
+        primarySwatch: Colors.blue,
+      ),
+      home:  ContactListPage(),
+    );
+  }
+}
+
+
+
